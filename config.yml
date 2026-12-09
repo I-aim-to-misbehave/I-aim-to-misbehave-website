@@ -1,13 +1,12 @@
-# Drop-in config for the "homepage" theme. Replace every EDIT ME.
 theme: homepage
 lang: "en"
 color_scheme: dark            # auto | light | dark
 
-title: "Nixie"            
+title: "Moongarden"            
 avatar: "./images/profile.jpeg"
-name: "nixiepetal"            # shows in the title bar as ~/yourhandle
-tagline: "welcome to my little corner of the internet. there are many homepages, but this one is mine."
-now: "into sitlen pona, RF, and old phones."   # remove this line to hide the highlighter strip
+name: "Nixie (she/her/many)"
+tagline: "cheesed to meet you, petal~"
+now: "into sitlen pona, RF, and old phones."
 
 links:
   - link:
@@ -41,6 +40,3 @@ socials:
 
 # free-form html: webring, 88x31 buttons, "best viewed in" etc.
 footer: 'part of the <a href="https://example.com/ring">example web ring</a>. [ <a href="#">prev</a> | <a href="#">random</a> | <a href="#">next</a> ]'
-colophon: "written in plain html and css. hosted on github pages with linkyee."
-copyright: "&copy; 2026 your name"
-google_analytics_id:
