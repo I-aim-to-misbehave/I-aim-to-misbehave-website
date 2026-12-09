@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}"{% if color_scheme == "light" %} class="scheme-light"{% elsif color_scheme == "dark" %} class="scheme-dark"{% endif %}>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{{ title }}</title>
+  <meta name="description" content="{{ tagline | strip_html | escape }}">
+  <meta name="last-modified" content="{{ last_modified_at }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ title | escape }}">
+  <meta property="og:description" content="{{ tagline | strip_html | escape }}">
+  <meta property="og:image" content="{{ avatar }}">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="{{ title | escape }}">
+  <meta name="twitter:description" content="{{ tagline | strip_html | escape }}">
+  <meta name="twitter:image" content="{{ avatar }}">
+  <link rel="icon" href="./images/favicons/favicon.ico">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="./styles.css">
+  {% if google_analytics_id %}
+  <script async src="https://www.googletagmanager.com/gtag/js?id={{ google_analytics_id }}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', '{{ google_analytics_id }}');
+  </script>
+  {% endif %}
+</head>
+<body>
+  <main class="win">
+    <div class="titlebar">
+      <span class="titlebar-name">~/{{ name }}</span>
+      <span class="titlebar-btns" aria-hidden="true">_ &#9633; x</span>
+    </div>
+
+    <div class="pane">
+      <header class="id">
+        <img class="avatar" src="{{ avatar }}" alt="{{ title | escape }}" width="96" height="96">
+        <div class="id-text">
+          <h1>{{ title }}</h1>
+          <p class="tagline">{{ tagline }}</p>
+        </div>
+      </header>
+
+      {% if now %}
+      <p class="now"><strong>right now:</strong> {{ now }}</p>
+      {% endif %}
+
+      <h2 class="sect">links</h2>
+      <nav aria-label="links">
+        <ul class="links">
+          {% for item in links %}{% assign link = item.link %}
+          <li>
+            <a class="link" href="{{ link.url }}"{% if link.target %} target="{{ link.target }}" rel="noopener"{% endif %}{% if link.title %} title="{{ link.title | escape }}"{% endif %}>
+              {% if link.icon %}<i class="link-icon {{ link.icon }}" aria-hidden="true"></i>{% endif %}
+              <span class="link-text">{{ link.text }}</span>
+            </a>
+          </li>
+          {% endfor %}
+        </ul>
+      </nav>
+
+      {% if socials.size > 0 %}
+      <h2 class="sect">elsewhere</h2>
+      <ul class="buttons">
+        {% for item in socials %}{% assign social = item.social %}
+        <li>
+          <a class="badge" href="{{ social.url }}"{% if social.target %} target="{{ social.target }}" rel="noopener me"{% endif %} aria-label="{{ social.alt | default: social.title | escape }}"{% if social.title %} title="{{ social.title | escape }}"{% endif %}>
+            <i class="{{ social.icon }}" aria-hidden="true"></i>
+          </a>
+        </li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+    </div>
+
+    <footer class="foot">
+      {% if footer %}<div class="ring">{{ footer }}</div>{% endif %}
+      {% if colophon %}<p class="colophon">{{ colophon }}</p>{% endif %}
+      {% if copyright %}<p class="copy">{{ copyright }}</p>{% endif %}
+    </footer>
+  </main>
+  <script src="./scripts.js"></script>
+</body>
+</html>

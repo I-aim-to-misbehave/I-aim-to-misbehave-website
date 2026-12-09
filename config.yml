@@ -1,145 +1,46 @@
-# =============================================================================
-# Nixie — linkyee Site Configuration (ethical hacker edition)
-#
-# Search for "YOUR-" to find every placeholder that still needs your info.
-# This file is rendered through Liquid, so {{ year }} below is filled in at
-# build time. Never put API keys or tokens in this file; it is public.
-# =============================================================================
-
-# Built-in themes: default | minimal-mono | editorial-serif | neo-brutalism
-#                  glassmorphism | terminal-retro | paper-card | newsprint
-# terminal-retro is on-brand for a red teamer. If you want something more
-# corporate for recruiters, switch to minimal-mono.
-theme: terminal-retro
-
+# Drop-in config for the "homepage" theme. Replace every EDIT ME.
+theme: homepage
 lang: "en"
+color_scheme: dark            # auto | light | dark
 
-# terminal-retro is dark-first, so we pin dark mode.
-color_scheme: dark
-
-# No plugins needed. Remove nothing; this keeps the build dependency-free.
-plugins: []
-
-# Paste your Google Analytics ID (G-XXXXXXXXXX) to see visits, or leave blank.
-google_analytics_id:
-
-# -----------------------------------------------------------------------------
-# Profile header
-# Drop your photo or logo at ./images/profile.jpeg (square, 400x400+ is ideal)
-# -----------------------------------------------------------------------------
-title: "Nixie | Ethical Hacker"
+title: "Nixie"            
 avatar: "./images/profile.jpeg"
-name: "Nixie"
-tagline: >-
-    Ethical hacker and Red Team Penetration Tester. 10+ years in IT: five breaking in
-    (network, social engineering, wireless/RF, physical, purple team) and five keeping
-    the lights on as a sysadmin. GAWN · Security+. 🔐
+name: "nixiepetal"            # shows in the title bar as ~/yourhandle
+tagline: "welcome to my little corner of the internet. there are many homepages, but this one is mine."
+now: "into sitlen pona, RF, and old phones."   # remove this line to hide the highlighter strip
 
-# -----------------------------------------------------------------------------
-# Links, ordered by priority: hiring/professional first, then the community
-# and personal side.
-# -----------------------------------------------------------------------------
 links:
-  # ---- Professional ----
   - link:
-      icon: "fa-solid fa-envelope-open-text"
-      text: "Work With Me <span class='link-button-text'>(pentest · red team · purple team)</span>"
-      url: "https://YOUR-BOOKING-LINK.com"
-      alt: "Book a conversation with Nixie about penetration testing and red team work"
-      title: "Book a conversation"
+      icon: "fa-solid fa-pen-nib"
+      text: "writing"
+      url: "https://example.com/writing"
       target: "_blank"
-
-  - link:
-      icon: "fa-solid fa-file-lines"
-      text: "Résumé <span class='link-button-text'>(PDF)</span>"
-      url: "https://YOUR-SITE.com/nixie-resume.pdf"
-      alt: "Download Nixie's résumé as a PDF"
-      title: "Download résumé"
-      target: "_blank"
-
-  - link:
-      icon: "fa-solid fa-certificate"
-      text: "Certifications <span class='link-button-text'>(GAWN · Security+)</span>"
-      url: "https://YOUR-CREDLY-OR-GIAC-BADGE-LINK"
-      alt: "Verify Nixie's GIAC GAWN and CompTIA Security+ certifications"
-      title: "Verified certifications"
-      target: "_blank"
-
   - link:
       icon: "fa-brands fa-github"
-      text: "GitHub <span class='link-button-text'>(tools &amp; scripts)</span>"
-      url: "https://github.com/YOUR-HANDLE"
-      alt: "Nixie's security tools and scripts on GitHub"
-      title: "Nixie on GitHub"
+      text: "github"
+      url: "https://github.com/yourname"
       target: "_blank"
-
-  # ---- Community / personal ----
   - link:
-      icon: "fa-solid fa-terminal"
-      text: "Blog &amp; Write-ups <span class='link-button-text'>(what I've learned breaking things)</span>"
-      url: "https://YOUR-BLOG.com"
-      alt: "Nixie's security blog and write-ups"
-      title: "Blog and write-ups"
-      target: "_blank"
+      icon: "fa-solid fa-envelope"
+      text: "email me"
+      url: "mailto:you@example.com"
 
-  - link:
-      icon: "fa-solid fa-flag"
-      text: "Hack The Box / TryHackMe <span class='link-button-text'>(CTF profile)</span>"
-      url: "https://app.hackthebox.com/users/YOUR-ID"
-      alt: "Nixie's Hack The Box profile"
-      title: "CTF profile"
-      target: "_blank"
-
-  - link:
-      icon: "fa-brands fa-spotify"
-      text: "My Playlist <span class='link-button-text'>(what's on while I hack)</span>"
-      url: "https://open.spotify.com/YOUR-PLAYLIST"
-      alt: "Nixie's playlist on Spotify"
-      title: "Nixie's playlist"
-      target: "_blank"
-
-# -----------------------------------------------------------------------------
-# Social buttons. Delete any you don't use; reorder freely.
-# -----------------------------------------------------------------------------
 socials:
   - social:
-      icon: "fa-brands fa-linkedin"
-      url: "https://www.linkedin.com/in/YOUR-HANDLE/"
-      title: "Nixie on LinkedIn"
-      alt: "Nixie on LinkedIn"
+      icon: "fa-brands fa-mastodon"
+      url: "https://mastodon.social/@you"
+      title: "mastodon"
+      alt: "mastodon"
       target: "_blank"
   - social:
-      icon: "fa-brands fa-github"
-      url: "https://github.com/YOUR-HANDLE"
-      title: "Nixie on GitHub"
-      alt: "Nixie on GitHub"
+      icon: "fa-brands fa-bluesky"
+      url: "https://bsky.app/profile/you"
+      title: "bluesky"
+      alt: "bluesky"
       target: "_blank"
-  - social:
-      icon: "fa-brands fa-x-twitter"
-      url: "https://x.com/YOUR-HANDLE"
-      title: "Nixie on X"
-      alt: "Nixie on X"
-      target: "_blank"
-  - social:
-      icon: "fa-brands fa-instagram"
-      url: "https://www.instagram.com/YOUR-HANDLE/"
-      title: "Nixie on Instagram"
-      alt: "Nixie on Instagram"
-      target: "_blank"
-  - social:
-      icon: "fa-solid fa-envelope"
-      url: "mailto:n7nickmachan@gmail.com"
-      title: "Email Nixie"
-      alt: "Email Nixie"
-      target: "_self"
 
-# -----------------------------------------------------------------------------
-# Footer
-# -----------------------------------------------------------------------------
-footer: >
-    Open to red team, penetration testing, and purple team opportunities.
-    <br>Authorized testing only. Always. 🛡️
-
-# linkyee is free and open source; keeping the credit link is appreciated but optional.
-copyright: >
-  © {{ year }} Nixie. Powered by <a href="https://github.com/ZhgChgLi/linkyee" target="_blank">linkyee</a>
+# free-form html: webring, 88x31 buttons, "best viewed in" etc.
+footer: 'part of the <a href="https://example.com/ring">example web ring</a>. [ <a href="#">prev</a> | <a href="#">random</a> | <a href="#">next</a> ]'
+colophon: "written in plain html and css. hosted on github pages with linkyee."
+copyright: "&copy; 2026 your name"
+google_analytics_id:
