@@ -1,42 +1,5 @@
-theme: homepage
+theme: plain
 lang: "en"
-color_scheme: dark            # auto | light | dark
-
-title: "Moongarden"            
-avatar: "./images/profile.jpeg"
-name: "Nixie (she/her/many)"
-tagline: "cheesed to meet you, petal~"
-now: "into sitlen pona, RF, and old phones."
-
-links:
-  - link:
-      icon: "fa-solid fa-pen-nib"
-      text: "writing"
-      url: "https://example.com/writing"
-      target: "_blank"
-  - link:
-      icon: "fa-brands fa-github"
-      text: "github"
-      url: "https://github.com/yourname"
-      target: "_blank"
-  - link:
-      icon: "fa-solid fa-envelope"
-      text: "email me"
-      url: "mailto:you@example.com"
-
-socials:
-  - social:
-      icon: "fa-brands fa-mastodon"
-      url: "https://mastodon.social/@you"
-      title: "mastodon"
-      alt: "mastodon"
-      target: "_blank"
-  - social:
-      icon: "fa-brands fa-bluesky"
-      url: "https://bsky.app/profile/you"
-      title: "bluesky"
-      alt: "bluesky"
-      target: "_blank"
-
-# free-form html: webring, 88x31 buttons, "best viewed in" etc.
-footer: 'part of the <a href="https://example.com/ring">example web ring</a>. [ <a href="#">prev</a> | <a href="#">random</a> | <a href="#">next</a> ]'
+title: "nixie @ Moongarden"
+name: "nixie & friends"
+tagline: "Good morning, petal~ ::)"

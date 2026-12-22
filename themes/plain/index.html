@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>{{ title }}</title>
+  <style>
+    body { max-width: 30em; margin: 3em auto; padding: 0 1em; font-size: 1.15rem; line-height: 1.5; }
+    li { margin: .5em 0; }
+  </style>
+</head>
+<body>
+  <h1>{{ name }}</h1>
+  <p>{{ tagline }}</p>
+  <ul>
+    {% for item in links %}
+    <li><a href="{{ item.link.url }}">{{ item.link.text }}</a></li>
+    {% endfor %}
+  </ul>
+</body>
+</html>
